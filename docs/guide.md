@@ -48,7 +48,9 @@ Ctrl+Alt+B right panel, Ctrl+Shift+` new terminal, Ctrl+Tab and Ctrl+Shift+Tab n
 ## Workspace map
 
 Open it with the map icon at the left or Ctrl+Alt+M. It shows projects, sessions and sub sessions as **Map**, **List**
-or **Board**, with what needs you, what runs and what is idle. Click a node for details and **Go to pane**. The map
+or **Board**, with what needs you, what runs and what is idle. The map has one box per project, and in it a card per session; the
+one that waits for you is on top. A blue line joins two sessions that write to each other now, a dashed one two that you linked.
+**fit** makes everything smaller, down to half size. Click a card for details and **Go to pane**. The map
 never types into an agent. Some agents cannot say that they need you; the map says so for them.
 
 ## Asking an agent in another session
@@ -84,6 +86,11 @@ phone, signed in to the same account. The app is a file, not in the Play Store: 
 
 The phone can then see sessions, type into terminals and answer permission prompts. Change that in the device list,
 or choose **Revoke** to cut it off.
+
+**Widgets for the home screen** (Android 12 or newer): in the app's **Settings**, under **Home screen widgets**, press the one you
+want: the list of sessions, the workspace map, or how many sessions wait for you. A tap on a session opens it. A widget shows names
+of sessions and projects to anyone who sees the unlocked phone, and says when its state was seen last. While a widget is on the home
+screen, the app keeps its connection to the computer. A widget never approves or sends anything.
 
 The phone app gets its new versions from this computer: on Wi-Fi by itself, and it goes in while you do not use it. Android asks once to allow this
 (**Allow from this source**). After an update, open the app once to use your voice again; messages come without that.
